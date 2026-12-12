@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172">
 <defs><linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
-<rect x=".5" y=".5" width="419" height="149" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect x=".5" y=".5" width="419" height="171" rx="12" fill="#ffffff" stroke="#d0d7de"/>
 <rect x="0" y="0" width="420" height="4" rx="2" fill="url(#ac)"/>
 <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <text x="24" y="50" font-size="22">🇰🇷</text>
 <text x="58" y="50" font-size="20" font-weight="700" fill="#1f2328">KoreanLM</text>
 <text x="24" y="86" font-size="14" fill="#57606a">한국어 언어모델 오픈소스</text>
-<rect x="24" y="118" width="36" height="20" rx="10" fill="none" stroke="url(#ac)"/>
-<text x="30" y="132" font-size="12" fill="#57606a">LLM</text>
+<rect x="24" y="140" width="36" height="20" rx="10" fill="none" stroke="url(#ac)"/>
+<text x="30" y="154" font-size="12" fill="#57606a">LLM</text>
 </g></svg>
