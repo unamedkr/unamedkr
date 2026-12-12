@@ -1,35 +1,77 @@
-### 안녕하세요, UNAMED입니다 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img src="assets/banner-light.svg" width="100%" alt="unamedkr — Local AI, LLM systems, GPU kernels">
+  </picture>
+</p>
 
-로컬 AI를 연구하고 만듭니다. 내 PC에서 돌아가는 LLM, 조직 문서를 공부하는 모델, 어떤 GPU에서나 도는 CUDA를 다룹니다.
+<p align="center">
+  <a href="https://quantumai.kr"><img src="https://img.shields.io/badge/QuantumAI-quantumai.kr-2563eb?style=for-the-badge&logoColor=white" alt="quantumai.kr"></a>
+  <a href="https://h3lab.kr"><img src="https://img.shields.io/badge/H3LAB-h3lab.kr-7c3aed?style=for-the-badge" alt="h3lab.kr"></a>
+  <a href="https://github.com/ailab-kr"><img src="https://img.shields.io/badge/AI%20Lab-ailab--kr-06b6d4?style=for-the-badge&logo=github&logoColor=white" alt="ailab-kr"></a>
+  <a href="https://github.com/quantumaikr"><img src="https://img.shields.io/badge/GitHub-quantumaikr-24292f?style=for-the-badge&logo=github&logoColor=white" alt="quantumaikr"></a>
+</p>
 
-- 🏢 **QuantumAI** — [quantumai.kr](https://quantumai.kr) · GitHub [@quantumaikr](https://github.com/quantumaikr)
-- 🧪 **H3LAB** — [h3lab.kr](https://h3lab.kr)
-- 🔬 **AI Lab** — 연구 조직 [@ailab-kr](https://github.com/ailab-kr)
+<p align="center">
+  내 PC에서 돌아가는 LLM, 조직 문서를 스스로 공부하는 모델, 어떤 GPU에서나 도는 CUDA를 연구하고 만듭니다.<br>
+  <sub>Local LLMs · self-studying models for real organisations · CUDA on any chip</sub>
+</p>
 
----
+<h3 align="center">🚀 Projects</h3>
 
-#### 🚀 공개 프로젝트
+<p align="center">
+  <a href="https://github.com/quantumaikr/quant.cpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-quant-cpp-dark.svg"><img src="assets/card-quant-cpp-light.svg" width="420" alt="quant.cpp"></picture></a>
+  <a href="https://github.com/quantumaikr/KoreanLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-koreanlm-dark.svg"><img src="assets/card-koreanlm-light.svg" width="420" alt="KoreanLM"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ailab-kr/opengpu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-opengpu-dark.svg"><img src="assets/card-opengpu-light.svg" width="420" alt="OpenGPU"></picture></a>
+  <a href="https://github.com/quantumaikr/quantumrag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-quantumrag-dark.svg"><img src="assets/card-quantumrag-light.svg" width="420" alt="QuantumRAG"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/quantumaikr/findr"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-findr-dark.svg"><img src="assets/card-findr-light.svg" width="420" alt="findr"></picture></a>
+  <a href="https://github.com/quantumaikr/orglab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orglab-dark.svg"><img src="assets/card-orglab-light.svg" width="420" alt="orglab"></picture></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ailab-kr/hangeol-llm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hangeol-llm-dark.svg"><img src="assets/card-hangeol-llm-light.svg" width="420" alt="hangeol-llm"></picture></a>
+  <a href="https://github.com/ailab-kr/webrobot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-webrobot-dark.svg"><img src="assets/card-webrobot-light.svg" width="420" alt="webrobot"></picture></a>
+</p>
 
-| 프로젝트 | 설명 |
-|---|---|
-| [quant.cpp](https://github.com/quantumaikr/quant.cpp) ⭐ | 7배 긴 문맥을 처리하는 LLM 추론. 순수 C, 의존성 없음, 무손실 KV 캐시 압축, 헤더 하나짜리 라이브러리 |
-| [KoreanLM](https://github.com/quantumaikr/KoreanLM) ⭐ | 한국어 언어모델 오픈소스 |
-| [OpenGPU](https://github.com/ailab-kr/opengpu) | 수정하지 않은 CUDA C++ 코드를 어떤 칩에서든 실행하고, 실제로 얼마나 잘 도는지 측정. 참조 구현, 적합성 시험, 백엔드 규약 |
-| [QuantumRAG](https://github.com/quantumaikr/quantumrag) | 비싼 계산을 색인 단계로 옮겨 빠르고 정확하게 답하는 RAG 엔진 |
-| [findr](https://github.com/quantumaikr/findr) | 기억나는 대로 물으면 내 PC가 찾아 주는 로컬 자연어 파일·사진 검색 |
-| [orglab](https://github.com/quantumaikr/orglab) | "조직은 마음대로 되는가" — 로컬 AI 7종으로 다시 해 본 조직 실험 |
-| [hangeol-llm](https://github.com/ailab-kr/hangeol-llm) | 고등학생부터 LLM 실무까지 한 걸음씩 배우는 인터랙티브 학습 사이트 |
-| [webrobot](https://github.com/ailab-kr/webrobot) | 설치 없이 웹 브라우저에서 실제 로봇(LeRobot SO-101)을 제어 |
-| [aiboot](https://github.com/ailab-kr/aiboot) | PC를 켜면 바로 로컬 LLM 서버로 부팅(연구 단계) |
+<h3 align="center">🛠 Recent open-source contributions</h3>
 
-#### 🛠 최근 오픈소스 기여
+<div align="center">
 
-- **LLVM** — [clang][SPIR-V] CUDA/HIP 커널의 호출 규약을 타입이 아니라 CodeGen에서 지정 ([#246644](https://github.com/llvm/llvm-project/pull/246644), 병합)
-- **Unsloth** — unsloth-zoo block_swap 디스크 계층 계획 수정 ([#3378](https://github.com/unslothai/unsloth-zoo/pull/3378), 반영), Qwen4 학습 속도 이슈 보고(transformers 5.27에서 약 12배)
-- **llama.cpp** — SYCL `OUT_PROD`의 비연속 f32 입력 지원 ([#33544](https://github.com/ggml-org/llama.cpp/pull/33544)), Qwen4 Intel AutoRound 변환 문제 보고
-- **opencode** — Windows PowerShell 5.1에서 한글 스크립트가 깨지는 문제 수정 ([#69027](https://github.com/anomalyco/opencode/pull/69027))
+| | Project | Contribution | Status |
+|:-:|---|---|:-:|
+| 🐉 | **LLVM** | [clang][SPIR-V] set the kernel calling convention of CUDA/HIP kernels in CodeGen — [#246644](https://github.com/llvm/llvm-project/pull/246644) | ✅ merged |
+| 🦥 | **Unsloth** | block_swap: plan the disk tier against the chunked host commit — [unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378) | ✅ merged |
+| 🦥 | **Unsloth** | Qwen4 training: transformers 5.27 batched QSA indexer is ~12× faster (issue) | 📣 reported |
+| 🦙 | **llama.cpp** | sycl: support non-contiguous f32 src0 in OUT_PROD — [#33544](https://github.com/ggml-org/llama.cpp/pull/33544) | 🔍 in review |
+| 🦙 | **llama.cpp** | convert: Intel AutoRound Qwen4 checkpoint fails with a misleading error (issue) | 📣 reported |
+| 💻 | **opencode** | write new PowerShell scripts with a UTF-8 BOM (Korean text on PS 5.1) — [#69027](https://github.com/anomalyco/opencode/pull/69027) | 🔍 in review |
 
-#### 🔭 지금 하는 일
+</div>
 
-- **MARS** (Memory-Augmented Reasoning & Search): 조직 문서를 스스로 공부한 모델이 어디를 찾을지, 근거가 충분한지, 언제 멈출지 판단하는 고급 RAG. 35B MoE를 RTX 5070 Ti 16GB 2장에서 학습
-- 소비자 GPU와 Intel Arc에서 LLM 학습·추론 최적화
+<h3 align="center">🔭 Now</h3>
+
+<p align="center">
+  <b>MARS</b> — Memory-Augmented Reasoning & Search: a model that studies an organisation's documents, then decides where to look,<br>
+  whether the evidence is enough and when to stop. 35B MoE trained on two RTX 5070 Ti 16 GB.<br>
+  <sub>LLM training & inference on consumer GPUs and Intel Arc</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white">
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white">
+  <img src="https://img.shields.io/badge/llama.cpp-000000?style=flat-square">
+  <img src="https://img.shields.io/badge/LLVM-262D3A?style=flat-square&logo=llvm&logoColor=white">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/unamedkr/unamedkr/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/unamedkr/unamedkr/output/snake.svg" width="100%" alt="contribution snake">
+  </picture>
+</p>
