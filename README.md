@@ -40,14 +40,18 @@
 
 <div align="center">
 
+<sub>4 merged · 3 in review · as of 2026-12-31</sub>
+
 | | Project | Contribution | Status |
 |:-:|---|---|:-:|
+| 🦙 | **llama.cpp** | sycl: support non-contiguous f32 src0 in OUT_PROD — [#33544](https://github.com/ggml-org/llama.cpp/pull/33544) | ✅ merged |
+| 🦥 | **Unsloth** | MoE LoRA targets: a regex scoped to shared_expert no longer enables routed-expert LoRA — [#23149](https://github.com/unslothai/unsloth/pull/23149) | ✅ merged |
 | 🐉 | **LLVM** | [clang][SPIR-V] set the kernel calling convention of CUDA/HIP kernels in CodeGen — [#246644](https://github.com/llvm/llvm-project/pull/246644) | ✅ merged |
 | 🦥 | **Unsloth** | block_swap: plan the disk tier against the chunked host commit — [unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378) | ✅ merged |
-| 🦥 | **Unsloth** | Qwen4 training: transformers 5.27 batched QSA indexer is ~12× faster (issue) | 📣 reported |
-| 🦙 | **llama.cpp** | sycl: support non-contiguous f32 src0 in OUT_PROD — [#33544](https://github.com/ggml-org/llama.cpp/pull/33544) | 🔍 in review |
-| 🦙 | **llama.cpp** | convert: Intel AutoRound Qwen4 checkpoint fails with a misleading error (issue) | 📣 reported |
+| 🦙 | **llama.cpp** | convert: support MXFP8/MXFP4 compressed-tensors for Qwen4 (Intel AutoRound), fixes [#33764](https://github.com/ggml-org/llama.cpp/issues/33764) — [#34253](https://github.com/ggml-org/llama.cpp/pull/34253) | 🔍 in review |
+| 🦥 | **Unsloth** | warn at import when Python.h is missing, before Triton fails at the first training step — [#23599](https://github.com/unslothai/unsloth/pull/23599) | 🔍 in review |
 | 💻 | **opencode** | write new PowerShell scripts with a UTF-8 BOM (Korean text on PS 5.1) — [#69027](https://github.com/anomalyco/opencode/pull/69027) | 🔍 in review |
+| 🦥 | **Unsloth** | build the device-map skeleton on the meta device (no 41 GB host allocation for Qwen4) — [#23598](https://github.com/unslothai/unsloth/pull/23598) | ↪️ closed in favor of [#25749](https://github.com/unslothai/unsloth/pull/25749) |
 
 </div>
 
