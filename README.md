@@ -13,12 +13,16 @@
 </p>
 
 <p align="center">
-  내 PC에서 돌아가는 LLM, 조직 문서를 스스로 공부하는 모델, 어떤 GPU에서나 도는 CUDA를 연구하고 만듭니다.<br>
-  <sub>Local LLMs · self-studying models for real organisations · CUDA on any chip</sub>
+  내 PC에서 돌아가는 LLM 엔진, 필요한 정보를 스스로 찾아 답하는 모델, 어떤 GPU에서나 도는 CUDA를 연구하고 만듭니다.<br>
+  <sub>Local LLM inference · models that learn where to look · CUDA on any chip</sub>
 </p>
 
 <h3 align="center">🚀 Projects</h3>
 
+<p align="center">
+  <a href="https://github.com/ailab-kr/hexa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hexa-dark.svg"><img src="assets/card-hexa-light.svg" width="420" alt="Hexa"></picture></a>
+  <a href="https://github.com/ailab-kr/scanning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-scanning-dark.svg"><img src="assets/card-scanning-light.svg" width="420" alt="Scanning"></picture></a>
+</p>
 <p align="center">
   <a href="https://github.com/quantumaikr/quant.cpp"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-quant-cpp-dark.svg"><img src="assets/card-quant-cpp-light.svg" width="420" alt="quant.cpp"></picture></a>
   <a href="https://github.com/quantumaikr/KoreanLM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-koreanlm-dark.svg"><img src="assets/card-koreanlm-light.svg" width="420" alt="KoreanLM"></picture></a>
@@ -40,7 +44,7 @@
 
 <div align="center">
 
-<sub>4 merged · 3 in review · as of 2026-12-31</sub>
+<sub>4 merged · 4 in review · as of 2026-12-31</sub>
 
 | | Project | Contribution | Status |
 |:-:|---|---|:-:|
@@ -49,7 +53,8 @@
 | 🐉 | **LLVM** | [clang][SPIR-V] set the kernel calling convention of CUDA/HIP kernels in CodeGen — [#246644](https://github.com/llvm/llvm-project/pull/246644) | ✅ merged |
 | 🦥 | **Unsloth** | block_swap: plan the disk tier against the chunked host commit — [unsloth-zoo #3378](https://github.com/unslothai/unsloth-zoo/pull/3378) | ✅ merged |
 | 🦙 | **llama.cpp** | convert: support MXFP8/MXFP4 compressed-tensors for Qwen4 (Intel AutoRound), fixes [#33764](https://github.com/ggml-org/llama.cpp/issues/33764) — [#34253](https://github.com/ggml-org/llama.cpp/pull/34253) | 🔍 in review |
-| 🦥 | **Unsloth** | warn at import when Python.h is missing, before Triton fails at the first training step — [#23599](https://github.com/unslothai/unsloth/pull/23599) | 🔍 in review |
+| 🦙 | **llama.cpp** | server: keep one context checkpoint per min-step span, fixes [#36351](https://github.com/ggml-org/llama.cpp/issues/36351) — [#36375](https://github.com/ggml-org/llama.cpp/pull/36375) | 🔍 in review |
+| 🦥 | **Unsloth** | Qwen4 QSA: left-padded batches use the vectorised indexer mask — [unsloth-zoo #4794](https://github.com/unslothai/unsloth-zoo/pull/4794) | 🔍 in review |
 | 💻 | **opencode** | write new PowerShell scripts with a UTF-8 BOM (Korean text on PS 5.1) — [#69027](https://github.com/anomalyco/opencode/pull/69027) | 🔍 in review |
 | 🦥 | **Unsloth** | build the device-map skeleton on the meta device (no 41 GB host allocation for Qwen4) — [#23598](https://github.com/unslothai/unsloth/pull/23598) | ↪️ closed in favor of [#25749](https://github.com/unslothai/unsloth/pull/25749) |
 
@@ -58,8 +63,9 @@
 <h3 align="center">🔭 Now</h3>
 
 <p align="center">
-  <b>MARS</b> — Memory-Augmented Reasoning & Search: a model that studies an organisation's documents, then decides where to look,<br>
-  whether the evidence is enough and when to stop. 35B MoE trained on two RTX 5070 Ti 16 GB.<br>
+  <b><a href="https://github.com/ailab-kr/hexa">Hexa</a></b> — a local LLM inference engine for 16 GB Blackwell cards, measured on Korean.<br>
+  <b><a href="https://github.com/ailab-kr/scanning">Scanning</a></b> — a model that learns where information lives, then fetches the source and cites it.<br>
+  <b><a href="https://quantumai.kr">QuantumAI</a></b> — a desktop app that turns a plain request into files on your own PC.<br>
   <sub>LLM training & inference on consumer GPUs and Intel Arc</sub>
 </p>
 
